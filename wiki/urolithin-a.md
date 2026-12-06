@@ -47,6 +47,35 @@ Maps onto **two branches plus one parallel problem** of the [cascade](pathway-ma
 
 Does **not** address dysferlin or restore the C2A buffer. It may reach the Ca²⁺ leak **indirectly** — better mitochondria buffer Ca²⁺ and make less ROS, hence less RyR1 nitrosylation — see the revised calcium section below and [dysferlin-and-lgmd2b](dysferlin-and-lgmd2b.md).
 
+## Re-evaluation after the Bloch 2017 paper and correspondence (2026-12-06)
+
+Four changes, all modest. Net: **slightly favourable, with the main objection re-aimed and one concrete reason to wait.**
+
+**1. The authors themselves name the mitochondrial branch.** From the Discussion of *J Physiol* 2017;595(15):5191–5207:
+
+> "The pathways that lead from increased Ca²⁺ leak to pathogenesis in dysferlinopathies remain unknown, although... they may involve chemical modification of RyR1, calcium-induced proteolysis, **mitochondrial dysfunction** or ER stress."
+
+So UA's target branch is one of four candidates named by the primary authors, not an inference constructed in this wiki. And the same paper **excludes proteolysis acutely** — calpeptin gave no protection and junctophilin-1/2 were unchanged — which narrows the field slightly in UA's favour. (Calpain 3 remains plausible for *chronic* pathology; the paper notes it both degrades and associates with dysferlin and RyR1, making its contribution hard to dissect.)
+
+**2. UA belongs in the anti-leak/antioxidant list.** The [leak entry](ryr1-leak-and-selective-suppression.md) upgrades SS-31 and GHK-Cu on the chain *less ROS → less RyR1 nitrosylation → less leak*. UA clears the damaged mitochondria that **produce** that ROS — the same arm of the same loop, reached from a different direction. This was stated here but missing from that entry; now cross-listed.
+
+**3. ⏳ A pending experiment arbitrates this entire branch.** Bloch's lab is testing **whether leak itself drives ROS/RNS production** — a feed-forward loop — with results possibly before January 2027.
+
+- *If the loop is real:* UA, [SS-31](ss-31.md) and [GHK-Cu](ghk-cu.md) all move from "supportive" to **loop-breaking**, acting on the self-sustaining engine of the primary defect.
+- *If leak does not drive ROS:* they are treating a downstream consequence and their ceiling is lower.
+
+**Practical consequence: ask Bloch for this result before committing to the mitochondrial branch.** One experiment arbitrates three agents.
+
+**4. 🎯 The calcium objection should be re-aimed — this is the substantive change.** The section below objects that UA *adds* cytoplasmic Ca²⁺ into a nanodomain that has lost its buffer. Valid, but the leak-first model supports a sharper version:
+
+> **The reason he is weak is SR store depletion** — the store leaks down, so each contraction has less Ca²⁺ to release. UA's mechanism is *releasing Ca²⁺ out of the ER*, and **in skeletal muscle the ER is the SR**. On that framing UA performs a miniature version of the disease, and the objection speaks directly to **strength** rather than to damage.
+
+The mitigations below still apply — IP3R/MAM release is perinuclear and compartmentally distinct from the triad, quantities are small and transient, and SR Ca²⁺ is heavily buffered by calsequestrin — so the effect on the junctional store is probably negligible. But "may further deplete an already-depleted store" is a more decision-relevant worry than "adds calcium somewhere," and it is the version to carry forward.
+
+**Complication — SOICR.** The paper raises **store-overload-induced Ca²⁺ release** (citing Cully & Launikonis 2016) as an alternative to CICR. Under SOICR, *high* luminal Ca²⁺ triggers release — in which case UA, by lowering store load, would be neutral or even helpful. The authors lean away from SOICR (their Ca²⁺-free result argues against store overload) and state they are planning further experiments to determine the mechanism. Net: this adds uncertainty rather than resolving anything, and is a second question worth putting to the lab.
+
+**5. A Rycal would pair with UA better than dantrolene did.** *(speculative)* Dantrolene conflicted with UA because the two moved Ca²⁺ in opposite directions and dantrolene cost force. A Rycal stabilizes RyR1's closed state **without touching the transient**, so it would blunt CICR propagation of whatever Ca²⁺ UA releases, at no force cost. If a Rycal ever becomes accessible, the combination logic is **favourable rather than conflicting** — the old conflict inverts. See [rycals-collaboration-case](rycals-collaboration-case.md).
+
 ## ⚠️ The calcium collision — disease-specific caveat (revised 2026-11)
 
 **UA works by *releasing calcium from the ER*. In skeletal muscle the SR *is* the ER.** Under the [leak-first model](dysferlin-and-lgmd2b.md) both sides of this argument got stronger.
@@ -66,7 +95,7 @@ Does **not** address dysferlin or restore the C2A buffer. It may reach the Ca²�
 **Potential benefits:** targets the branch this patient demonstrably responds to; the only accessible agent hitting both the mitochondrial and fibrosis branches; human strength and 6MWT data (6MWT is directly comparable to the eculizumab case metric); OTC with no prescription needed; anti-inflammatory (CRP down) without steroid risk; supports satellite-cell regeneration.
 
 **Risks / caveats:**
-- **ER calcium release in a disease of failed nanodomain calcium buffering** (above) — introduce alone, with CK monitoring.
+- **ER calcium release in a disease of SR store depletion and failed nanodomain buffering** (above — note the re-aimed version: the worry is depleting an already-depleted store, which bears on *strength*, not only on damage) — introduce alone, with CK monitoring **and a timed functional measure**, since the sharpened objection predicts a force effect rather than a CK effect.
 - ~~**Interaction with dantrolene**~~ — **resolved by circumstance: dantrolene has been stopped.** No longer a barrier to introducing UA.
 - **mTORC1/anabolic conflict.** UA promotes autophagy/mitophagy partly via AMPK–ULK1; [tesamorelin](tesamorelin.md) and [leucine](leucine-and-mtorc1.md) exist to raise mTORC1, which *suppresses* autophagy. Time UA away from the anabolic window (e.g. UA morning, leucine around afternoon training, tesamorelin at night).
 - **Myalgia** is a listed possibly-related mild adverse effect — genuinely confounding in a myopathy patient. If aches appear, check CK before attributing them to the disease.
@@ -77,12 +106,13 @@ Does **not** address dysferlin or restore the C2A buffer. It may reach the Ca²�
 
 ## Where it fits
 
-On a risk-adjusted basis UA is a strong candidate — better evidence-to-accessibility ratio than most of the list (compare [SS-31](ss-31.md): investigational, costly, hard to source, mixed human trials). Ranked ~#5 in the [agent ranking](pathway-map-and-agent-ranking.md). Best characterised as **promising and accessible, with a disease-specific mechanistic question mark that must be tested empirically** — and testing is cheap: one agent, OTC, CK every 2–4 weeks plus functional tests.
+On a risk-adjusted basis UA is a strong candidate — better evidence-to-accessibility ratio than most of the list (compare [SS-31](ss-31.md): investigational, costly, hard to source, mixed human trials). **Ranked #8** in the [agent ranking](pathway-map-and-agent-ranking.md) as of 2026-12 — the highest-ranked agent that is both accessible and untried. *(This line previously read "~#5", stale across two re-rankings.)* The December 2026 re-evaluation above did not move it: the rationale is better founded and the main objection better aimed, but nothing is decisive enough to change its position. Best characterised as **promising and accessible, with a disease-specific mechanistic question mark that must be tested empirically** — and testing is cheap: one agent, OTC, CK every 2–4 weeks plus functional tests.
 
 Note: if the patient is *already* taking urolithin A alongside other mitochondrial agents, a stable CK on it is useful reassurance that the calcium elevation is not causing harm.
 
 ## Sources
 
+- Lukyanenko V, Muriel JM, Bloch RJ, "Coupling of excitation to Ca²⁺ release is modulated by dysferlin," *J Physiol* 2017;595(15):5191–5207 (DOI 10.1113/JP274515) — mitochondrial dysfunction named as a candidate leak→pathology route; calpain/junctophilin exclusion; CICR vs SOICR discussion. Provided by R.J. Bloch, Dec 2026.
 - Roussos et al., "Urolithin A modulates inter-organellar communication via calcium-dependent mitophagy to promote healthy ageing," *Autophagy* 2025. PMID 40944367; DOI 10.1080/15548627.2025.2561073: https://pmc.ncbi.nlm.nih.gov/articles/PMC12758194/
 - "Urolithin A improves muscle function by inducing mitophagy in muscular dystrophy," *Sci Transl Med*: https://www.science.org/doi/abs/10.1126/scitranslmed.abb0319
 - Urolithin A improves muscle strength and exercise performance — RCT, *Cell Reports Medicine* 2022: https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(22)00158-6
@@ -94,6 +124,7 @@ Note: if the patient is *already* taking urolithin A alongside other mitochondri
 
 - [Mitochondrial + proteostasis adjuncts](mitochondrial-proteostasis-adjuncts.md), [SS-31](ss-31.md), [lgmd2b-mitochondrial-dysfunction](lgmd2b-mitochondrial-dysfunction.md)
 - [Dantrolene and vamorolone](dantrolene-and-vamorolone.md) — the calcium interaction, now moot (dantrolene stopped)
-- [RyR1 leak and selective suppression](ryr1-leak-and-selective-suppression.md) — the indirect anti-leak route
+- [RyR1 leak and selective suppression](ryr1-leak-and-selective-suppression.md) — the indirect anti-leak route, the ROS↔leak loop, and the CICR/SOICR question
+- [Rycals collaboration case](rycals-collaboration-case.md) — why a Rycal would pair with UA better than dantrolene did
 - [Leucine and mTORC1](leucine-and-mtorc1.md), [tesamorelin](tesamorelin.md) — the anabolic/autophagy timing conflict
 - [Antifibrotic therapies](antifibrotic-therapies.md), [pathway map and agent ranking](pathway-map-and-agent-ranking.md)

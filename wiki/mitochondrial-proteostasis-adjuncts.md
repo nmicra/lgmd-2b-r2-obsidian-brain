@@ -10,6 +10,8 @@ Activates mitophagy (clears damaged mitochondria). Has human trials showing impr
 
 Support mitochondrial biogenesis; pair logically with the AMPK axis of [metformin](metformin.md) / [MOTS-c](mots-c.md). Accessible.
 
+The NAD+ precursor with the best *human muscle* data is actually [niacin](niacin.md) (strength + biogenesis + liver fat in mitochondrial myopathy), but it carries a disease-specific caveat that applies to all NAD+ boosters: CD38 converts NAD+ into cADPR, which sensitises ryanodine receptors. In mdx mice, inhibiting CD38 beat adding precursor. See [niacin](niacin.md).
+
 ## TUDCA (tauroursodeoxycholic acid)
 
 Bile-acid supplement. Reduces ER stress and supports protein folding/proteostasis, and independently helps fatty liver — a two-birds add for a fatty-liver + proteostasis-support profile. Accessible. Note: TUDCA is useful here for general ER stress and fatty liver, not as a dysferlin rescue (a frameshift/null genotype does not benefit from chaperone rescue — see [genotype-and-precision-therapy](genotype-and-precision-therapy.md)).

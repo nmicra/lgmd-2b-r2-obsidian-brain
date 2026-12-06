@@ -60,6 +60,8 @@ Because dantrolene specifically shortens **open-state dwell time**, it should pr
 
 ## Tesamorelin: why mass gain may not become strength
 
+> ⚠️ **Prior problem, added 2026-12:** the four mechanisms below assume the IGF-1 signal *reaches* the muscle. In dysferlin-null muscle it may not — the **IGF-1 receptor is mistrafficked into lysosomes**, and systemic IGF-1 produced **no hypertrophy at all** (while local IGF-1 did). So in this disease the question may not be "will mass convert to strength" but "will there be mass." See [tesamorelin](tesamorelin.md). The mechanisms below remain the correct analysis *if* hypertrophy occurs; this section is now downstream of an unresolved upstream doubt.
+
 Four mechanisms explain the documented GH mass/strength dissociation (see [tesamorelin](tesamorelin.md) for the trial evidence):
 
 - **Fluid retention.** GH causes sodium/water retention; DXA/bioimpedance "lean body mass" includes water, so part of the gain is not contractile tissue. Probably the largest contributor.
@@ -73,7 +75,7 @@ Four mechanisms explain the documented GH mass/strength dissociation (see [tesam
 
 Tesamorelin's anabolic signal **requires mechanical loading** to be directed into contractile protein. Dantrolene **reduces the mechanical loading** the muscle can generate. So dantrolene does not merely carry its own weakness side effect — it degrades the exact input tesamorelin depends on.
 
-**Predicted failure mode if unmanaged:** CPK falls (dantrolene working), lean mass rises (tesamorelin working), and function does not move — because the training stimulus in the middle was too damped to convert either into strength. That is 2009 with extra steps. See the biomarker-trap principle in [pathway-map-and-agent-ranking](pathway-map-and-agent-ranking.md).
+**Predicted failure mode if unmanaged:** CPK falls (dantrolene working), serum IGF-1 rises (tesamorelin working *on the pituitary*), lean mass rises or — given the receptor-trafficking defect — may not rise at all, and function does not move — because the training stimulus in the middle was too damped to convert either into strength. That is 2009 with extra steps. See the biomarker-trap principle in [pathway-map-and-agent-ranking](pathway-map-and-agent-ranking.md).
 
 ## Managing it — practical mitigations
 

@@ -30,6 +30,23 @@ This is strong outside validation of the [calcium-overload hub](dysferlin-and-lg
 
 Testing two existing drugs (found in mouse studies, **not yet tested in dysferlinopathy patients**): together, **dantrolene and vamorolone stopped the calcium leak, helped the membrane repair itself, and restored much of the lost strength.** They partly reduced the fat build-up but did *not* fully fix it, and did *not* restore efficient fat-burning.
 
+## ✅ Confirmed by Bloch directly (Dec 2026) — why it made him weaker
+
+The explanation this wiki reconstructed from mechanism has now been stated by the author of the primary work, and the supporting data are in his 2017 paper (*J Physiol* 595(15):5191–5207, Fig. 2 and Fig. 4B).
+
+> *"Dantrolene has a similar activity to S107, but it also suppresses normal Ca release (the data are also in the attached paper), which probably accounts for your feeling weaker when you were taking it."* — R.J. Bloch, correspondence
+
+**The controlled comparison exists, in one figure.** In dysferlin-null mouse fibres subjected to osmotic shock injury:
+
+| Drug (10 µM) | Protects against injury? | Cost to normal voltage-induced transient? |
+|---|---|---|
+| **Dantrolene** | Yes | **Yes** — concentration-dependent inhibition (Fig. 2) |
+| **S107** (Rycal) | Yes | **None detectable** (n=12, uninjured A/J and A/W) |
+
+So the "right target, blunt tool" reading is no longer inference. Dantrolene's protective action and its force cost are **separable properties**, and a compound exists that has the first without the second. See [RyR1 leak and selective suppression](ryr1-leak-and-selective-suppression.md).
+
+This also closes the question of whether a lower dose would have worked. The inhibition is intrinsic to dantrolene's mechanism, not a dosing artefact — consistent with what happened at 50 mg and again at 25 mg.
+
 ## How dantrolene works (the mechanics)
 
 Dantrolene calms an **overactive calcium-release channel called the ryanodine receptor (RyR1)** — the gate on the SR calcium reservoir. By dialing that channel down, it **plugs the calcium leak** and lowers the intracellular calcium overload.
